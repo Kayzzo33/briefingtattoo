@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+    <title>Briefing de Marca — Onzy Company</title>
+    <meta name="description" content="Briefing de marca para tatuadores — Onzy Company">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Decorative tattoo flash ornament (top-right) -->
+    <div class="ornament ornament--tr" aria-hidden="true">
+        <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="55" stroke="currentColor" stroke-width="0.6" stroke-dasharray="3 6"/>
+            <circle cx="60" cy="60" r="44" stroke="currentColor" stroke-width="0.4"/>
+            <line x1="60" y1="5" x2="60" y2="115" stroke="currentColor" stroke-width="0.4"/>
+            <line x1="5" y1="60" x2="115" y2="60" stroke="currentColor" stroke-width="0.4"/>
+            <line x1="20" y1="20" x2="100" y2="100" stroke="currentColor" stroke-width="0.3"/>
+            <line x1="100" y1="20" x2="20" y2="100" stroke="currentColor" stroke-width="0.3"/>
+            <polygon points="60,48 63,57 73,57 65,63 68,73 60,67 52,73 55,63 47,57 57,57" stroke="currentColor" stroke-width="0.7" fill="none"/>
+            <circle cx="60" cy="60" r="3" fill="currentColor" opacity="0.5"/>
+        </svg>
+    </div>
+
+    <!-- Decorative tattoo flash ornament (bottom-left) -->
+    <div class="ornament ornament--bl" aria-hidden="true">
+        <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+            <path d="M40 5 L45 20 L60 20 L48 29 L53 44 L40 35 L27 44 L32 29 L20 20 L35 20 Z" stroke="currentColor" stroke-width="0.6" fill="none"/>
+            <circle cx="40" cy="40" r="36" stroke="currentColor" stroke-width="0.4" stroke-dasharray="2 5"/>
+        </svg>
+    </div>
+
+    <div class="progress-wrap">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <div class="brandmark"><span class="word">Onzy Company</span><span class="by">by jKayzz</span></div>
+    <div class="step-counter" id="stepCounter"><b>00</b> / 17</div>
+
+    <div id="stage">
+
+        <!-- STEP 0 — COVER -->
+        <section class="step" data-step="0">
+            <div class="step-inner narrow cover-wrap">
+                <!-- big background ornament -->
+                <div class="cover-ornament" aria-hidden="true">
+                    <svg viewBox="0 0 300 300" fill="none">
+                        <circle cx="150" cy="150" r="140" stroke="currentColor" stroke-width="0.5" stroke-dasharray="4 8"/>
+                        <circle cx="150" cy="150" r="110" stroke="currentColor" stroke-width="0.4"/>
+                        <circle cx="150" cy="150" r="80" stroke="currentColor" stroke-width="0.3" stroke-dasharray="2 6"/>
+                        <line x1="150" y1="10" x2="150" y2="290" stroke="currentColor" stroke-width="0.4"/>
+                        <line x1="10" y1="150" x2="290" y2="150" stroke="currentColor" stroke-width="0.4"/>
+                        <line x1="50" y1="50" x2="250" y2="250" stroke="currentColor" stroke-width="0.3"/>
+                        <line x1="250" y1="50" x2="50" y2="250" stroke="currentColor" stroke-width="0.3"/>
+                        <polygon points="150,120 158,143 183,143 163,158 171,182 150,167 129,182 137,158 117,143 142,143" stroke="currentColor" stroke-width="1" fill="none"/>
+                        <path d="M150 90 Q160 105 150 120 Q140 105 150 90Z" stroke="currentColor" stroke-width="0.6" fill="none"/>
+                        <path d="M150 210 Q160 195 150 180 Q140 195 150 210Z" stroke="currentColor" stroke-width="0.6" fill="none"/>
+                        <path d="M90 150 Q105 160 120 150 Q105 140 90 150Z" stroke="currentColor" stroke-width="0.6" fill="none"/>
+                        <path d="M210 150 Q195 160 180 150 Q195 140 210 150Z" stroke="currentColor" stroke-width="0.6" fill="none"/>
+                        <circle cx="150" cy="150" r="6" fill="none" stroke="currentColor" stroke-width="0.8"/>
+                        <circle cx="150" cy="150" r="2" fill="currentColor" opacity="0.4"/>
+                    </svg>
+                </div>
+
+                <div class="cover-mark">Onzy Company</div>
+                <div class="cover-by">by jKayzz</div>
+                <div class="cover-divider"></div>
+                <div class="eyebrow" style="justify-content:center;"><span class="dash"></span>BRIEFING DE MARCA — TATUADORES</div>
+                <h1 class="headline">Antes de desenhar o seu site, a gente precisa entender a <em>sua arte</em>.</h1>
+                <p class="subline">Um formulário rápido, feito pra ser respondido em telas — uma pergunta de cada vez, sem enrolação. No fim, a gente já sai com tudo que precisa pra construir um site à altura do seu trabalho.</p>
+                <button class="btn-start" id="btnStart">Iniciar briefing
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="cover-meta">17 PERGUNTAS · ~6 MIN</div>
+            </div>
+        </section>
+
+        <!-- STEP 1 — IDENTIDADE -->
+        <section class="step" data-step="1">
+            <div class="step-inner narrow">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>IDENTIDADE</div>
+                <h1 class="headline">Qual o nome que vai representar você no site?</h1>
+                <p class="subline">Pode ser o nome do seu estúdio, sua marca ou seu nome artístico — o que o seu cliente já reconhece.</p>
+                <div class="field-block">
+                    <label class="field-label">Nome principal (topo do site)</label>
+                    <input type="text" id="f_nomePrincipal" placeholder="Ex: Mikaelian Tattoo">
+                </div>
+                <div class="field-block">
+                    <label class="field-label">Nome do tatuador(a) responsável, se for diferente</label>
+                    <input type="text" id="f_nomeTatuador" placeholder="Ex: Mikaelian Souza">
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 2 — BIO -->
+        <section class="step" data-step="2">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>SOBRE VOCÊ</div>
+                <h1 class="headline">Como você quer se apresentar pro seu cliente?</h1>
+                <p class="subline">É essa história que vai virar a seção "Sobre" do seu site — o que te trouxe até aqui, sua trajetória, o que move seu trabalho.</p>
+                <div class="field-block">
+                    <textarea class="big" id="f_bio" placeholder="Ex: Tatuador há 8 anos em Salvador, especialista em fineline e blackwork. Comecei desenhando pros amigos e hoje..."></textarea>
+                </div>
+                <div class="toggle-row" id="toggle_bioHelp">
+                    <div class="toggle"></div>
+                    <span class="toggle-label">Prefiro que a Onzy Company escreva por mim, com base nas minhas respostas</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 3 — ESTILOS -->
+        <section class="step" data-step="3">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>ESTILO</div>
+                <h1 class="headline">Quais estilos de tatuagem você faz?</h1>
+                <p class="subline">Selecione quantos fizer sentido. Isso define até o portfólio que vamos destacar primeiro.</p>
+                <div class="chip-grid" id="grid_estilos">
+                    <div class="chip" data-value="Fineline">Fineline</div>
+                    <div class="chip" data-value="Blackwork">Blackwork</div>
+                    <div class="chip" data-value="Realismo">Realismo</div>
+                    <div class="chip" data-value="Old School">Old School</div>
+                    <div class="chip" data-value="New School">New School</div>
+                    <div class="chip" data-value="Neo-Tradicional">Neo-Tradicional</div>
+                    <div class="chip" data-value="Geométrico">Geométrico</div>
+                    <div class="chip" data-value="Aquarela">Aquarela</div>
+                    <div class="chip" data-value="Pontilhismo / Dotwork">Pontilhismo / Dotwork</div>
+                    <div class="chip" data-value="Oriental / Japonês">Oriental / Japonês</div>
+                    <div class="chip" data-value="Tribal">Tribal</div>
+                    <div class="chip" data-value="Lettering / Caligrafia">Lettering / Caligrafia</div>
+                    <div class="chip" data-value="Autoral / Ilustrativo">Autoral / Ilustrativo</div>
+                    <div class="chip" data-value="Minimalista">Minimalista</div>
+                    <div class="chip" id="chip_outroEstilo" data-value="__outro">+ Outro</div>
+                </div>
+                <div class="conditional" id="cond_outroEstilo">
+                    <input type="text" id="f_outroEstilo" placeholder="Digite o(s) estilo(s) que não estão na lista">
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 4 — DIFERENCIAL -->
+        <section class="step" data-step="4">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>DIFERENCIAL</div>
+                <h1 class="headline">Você tem uma especialidade forte ou é versátil?</h1>
+                <div class="card-grid" id="grid_diferencial">
+                    <div class="opt-card" data-value="especialidade">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Tenho uma especialidade que é minha marca registrada</b><span>As pessoas te procuram especificamente por um estilo ou técnica.</span></div>
+                    </div>
+                    <div class="opt-card" data-value="versatil">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Sou versátil, transito bem entre vários estilos</b><span>Seu forte é se adaptar ao que o cliente pede.</span></div>
+                    </div>
+                    <div class="opt-card" data-value="definindo">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Ainda estou definindo minha identidade</b><span>Sem problema — o site pode te ajudar a construir isso.</span></div>
+                    </div>
+                </div>
+                <div class="field-block" style="margin-top:26px;">
+                    <label class="field-label">O que te diferencia tecnicamente? (opcional)</label>
+                    <textarea id="f_diferencialTexto" placeholder="Ex: traço extremamente fino, sombreado autoral, técnica própria de textura..."></textarea>
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 5 — HORÁRIOS POR DIA -->
+        <section class="step" data-step="5">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>ATENDIMENTO</div>
+                <h1 class="headline">Quais os dias e horários que você atende?</h1>
+                <p class="subline">Selecione os dias — cada um abre um bloco de horário específico para você preencher.</p>
+                <div class="field-block">
+                    <label class="field-label">Dias da semana</label>
+                    <div class="chip-grid" id="grid_dias">
+                        <div class="chip" data-value="Seg">Seg</div>
+                        <div class="chip" data-value="Ter">Ter</div>
+                        <div class="chip" data-value="Qua">Qua</div>
+                        <div class="chip" data-value="Qui">Qui</div>
+                        <div class="chip" data-value="Sex">Sex</div>
+                        <div class="chip" data-value="Sáb">Sáb</div>
+                        <div class="chip" data-value="Dom">Dom</div>
+                    </div>
+                </div>
+
+                <div id="horariosPorDiaContainer" class="day-hours-container"></div>
+
+                <div class="toggle-row" id="toggle_soAgendamento">
+                    <div class="toggle"></div>
+                    <span class="toggle-label">Atendo só com agendamento prévio (sem passar sem hora marcada)</span>
+                </div>
+                <button class="skip-btn" id="skip_horario">Prefiro combinar isso depois, direto com você</button>
+            </div>
+        </section>
+
+        <!-- STEP 6 — LOCAL -->
+        <section class="step" data-step="6">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>LOCAL</div>
+                <h1 class="headline">Onde você atende?</h1>
+                <div class="card-grid" id="grid_local">
+                    <div class="opt-card" data-value="proprio">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Estúdio próprio</b><span>Espaço exclusivamente seu.</span></div>
+                    </div>
+                    <div class="opt-card" data-value="compartilhado">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Estúdio compartilhado / coletivo</b><span>Divide o espaço com outros tatuadores.</span></div>
+                    </div>
+                    <div class="opt-card" data-value="domicilio">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Atendo a domicílio</b><span>Vai até o cliente.</span></div>
+                    </div>
+                    <div class="opt-card" data-value="itinerante">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Sou itinerante</b><span>Viaja pra tatuar, sem endereço fixo.</span></div>
+                    </div>
+                </div>
+                <div class="field-block" style="margin-top:26px;">
+                    <label class="field-label">Bairro / cidade (opcional)</label>
+                    <input type="text" id="f_localTexto" placeholder="Ex: Barra, Salvador - BA">
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 7 — PALETA DE CORES -->
+        <section class="step" data-step="7">
+            <div class="step-inner wide">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>PALETA DE CORES</div>
+                <h1 class="headline">Escolha as cores que representam sua identidade visual.</h1>
+                <p class="subline">Use as bolinhas abaixo como guias de tom — elas movem o seletor pra você, depois clique <strong>+ Adicionar</strong> para confirmar. Adicione até 5 cores.</p>
+
+                <div class="palette-layout">
+                    <div>
+                        <div class="picker-card" id="pickerCard">
+                            <canvas id="satvalCanvas" width="360" height="360"></canvas>
+                            <div class="picker-thumb" id="pickerThumb"></div>
+                        </div>
+                        <input type="range" class="hue-slider" id="hueSlider" min="0" max="360" value="0">
+
+                        <div class="hex-row">
+                            <div class="hex-swatch" id="hexSwatch"></div>
+                            <div class="hex-input-wrap">
+                                <span>#</span>
+                                <input type="text" id="hexInput" maxlength="6" value="FF0000">
+                            </div>
+                            <button class="btn-add" id="btnAddColor">+ Adicionar</button>
+                        </div>
+
+                        <p class="presets-hint">Guias de tom — clique pra posicionar o seletor:</p>
+                        <div class="presets-row" id="presetsRow"></div>
+                    </div>
+
+                    <div class="palette-panel">
+                        <h4 id="paletteTitle">Paleta Selecionada (0/5)</h4>
+                        <div class="palette-empty" id="paletteEmpty">Nenhuma cor selecionada ainda.</div>
+                        <div class="palette-items" id="paletteItems" style="display:none;"></div>
+                        <button class="btn-no-pref" id="btnNoPref">Não tenho preferência de cores</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 8 — ATMOSFERA -->
+        <section class="step" data-step="8">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>ATMOSFERA</div>
+                <h1 class="headline">Qual clima o site deve passar pra quem visitar?</h1>
+                <p class="subline">Pense no que você sente ao entrar no seu próprio estúdio.</p>
+                <div class="chip-grid" id="grid_atmosfera">
+                    <div class="chip" data-value="Sombrio & Underground">Sombrio & Underground</div>
+                    <div class="chip" data-value="Elegante & Sofisticado">Elegante & Sofisticado</div>
+                    <div class="chip" data-value="Minimalista & Clean">Minimalista & Clean</div>
+                    <div class="chip" data-value="Colorido & Vibrante">Colorido & Vibrante</div>
+                    <div class="chip" data-value="Old School Americana">Old School Americana</div>
+                    <div class="chip" data-value="Artístico & Autoral">Artístico & Autoral</div>
+                    <div class="chip" id="chip_outroAtmosfera" data-value="__outro">+ Outro</div>
+                </div>
+                <div class="conditional" id="cond_outroAtmosfera">
+                    <input type="text" id="f_outroAtmosfera" placeholder="Descreva o clima que você imagina">
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 9 — PORTFÓLIO -->
+        <section class="step" data-step="9">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>PORTFÓLIO</div>
+                <h1 class="headline">Quantas fotos de trabalhos você tem disponíveis pra usar no site?</h1>
+                <div class="card-grid" id="grid_portfolio">
+                    <div class="opt-card" data-value="drive">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Tenho tudo organizado num Drive ou pasta</b><span>Já consigo te mandar um link agora.</span></div>
+                    </div>
+                    <div class="opt-card" data-value="espalhado">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Tenho, mas está espalhado</b><span>Envio as fotos depois, separadamente.</span></div>
+                    </div>
+                    <div class="opt-card" data-value="semfotos">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Ainda não tenho fotos boas</b><span>Preciso de ajuda com isso.</span></div>
+                    </div>
+                </div>
+                <div class="conditional" id="cond_driveLink">
+                    <div class="field-block" style="margin-top:6px;">
+                        <label class="field-label">Link do Drive / pasta</label>
+                        <input type="url" id="f_driveLink" placeholder="https://drive.google.com/...">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 10 — REDES -->
+        <section class="step" data-step="10">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>PRESENÇA ONLINE</div>
+                <h1 class="headline">Onde seu cliente te encontra hoje?</h1>
+                <div class="field-block">
+                    <label class="field-label">Instagram</label>
+                    <input type="text" id="f_instagram" placeholder="@seu.perfil">
+                </div>
+                <div class="field-block">
+                    <label class="field-label">WhatsApp</label>
+                    <input type="tel" id="f_whatsapp" placeholder="(71) 9 9999-9999">
+                </div>
+                <div class="field-row">
+                    <div class="field-block">
+                        <label class="field-label">TikTok (opcional)</label>
+                        <input type="text" id="f_tiktok" placeholder="@seu.perfil">
+                    </div>
+                    <div class="field-block">
+                        <label class="field-label">Outro link (opcional)</label>
+                        <input type="text" id="f_outroLink" placeholder="Behance, portfólio, etc.">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 11 — IDENTIDADE ÚNICA -->
+        <section class="step" data-step="11">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>IDENTIDADE ÚNICA</div>
+                <h1 class="headline">O que faz alguém escolher você e não outro tatuador?</h1>
+                <p class="subline">Clique num tópico pra puxar a ideia, ou escreva livremente.</p>
+                <div class="chip-grid" id="grid_inspiraUnico" style="margin-bottom:18px;">
+                    <div class="chip" data-insert="Minha técnica: ">Minha técnica</div>
+                    <div class="chip" data-insert="Meu atendimento: ">Meu atendimento</div>
+                    <div class="chip" data-insert="Minha história: ">Minha história</div>
+                    <div class="chip" data-insert="Meu ambiente / estúdio: ">Meu ambiente</div>
+                    <div class="chip" data-insert="Meus materiais e biossegurança: ">Materiais & biossegurança</div>
+                </div>
+                <textarea class="big" id="f_diferencialUnico" placeholder="Ex: Cada tatuagem passa por um processo de estudo com o cliente antes de fechar o desenho..."></textarea>
+            </div>
+        </section>
+
+        <!-- STEP 12 — REFERÊNCIAS -->
+        <section class="step" data-step="12">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>REFERÊNCIAS</div>
+                <h1 class="headline">Tem algum site ou perfil que você acha inspirador?</h1>
+                <p class="subline">Pode ser de outro tatuador, marca ou até de outra área — o que importa é o estilo.</p>
+                <div class="dyn-list" id="listaReferencias">
+                    <div class="dyn-item">
+                        <input type="text" class="ref-input" placeholder="Link ou nome da referência">
+                        <button class="dyn-remove" onclick="removeDynItem(this)">×</button>
+                    </div>
+                </div>
+                <button class="add-link" id="btnAddRef">+ Adicionar referência</button>
+                <br>
+                <button class="skip-btn" id="skip_referencias">Não tenho referências, confio no trabalho de vocês</button>
+            </div>
+        </section>
+
+        <!-- STEP 13 — FAQ -->
+        <section class="step" data-step="13">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>PERGUNTAS FREQUENTES</div>
+                <h1 class="headline">O que seus clientes mais perguntam antes de fechar uma tattoo?</h1>
+                <p class="subline">FAQ são as dúvidas mais comuns — a gente coloca isso no site pra você não precisar responder a mesma coisa todo dia no direct. Marque as que fazem sentido.</p>
+                <div class="faq-list" id="grid_faq">
+                    <div class="faq-item" data-value="Quanto custa uma tatuagem?"><div class="box"></div><span>Quanto custa uma tatuagem?</span></div>
+                    <div class="faq-item" data-value="Dói muito?"><div class="box"></div><span>Dói muito?</span></div>
+                    <div class="faq-item" data-value="Como devo cuidar da tatuagem depois?"><div class="box"></div><span>Como devo cuidar da tatuagem depois?</span></div>
+                    <div class="faq-item" data-value="Posso parcelar?"><div class="box"></div><span>Posso parcelar?</span></div>
+                    <div class="faq-item" data-value="Preciso levar a referência pronta?"><div class="box"></div><span>Preciso levar a referência pronta?</span></div>
+                    <div class="faq-item" data-value="Vocês cobrem tatuagem antiga ou cicatriz?"><div class="box"></div><span>Vocês cobrem tatuagem antiga ou cicatriz?</span></div>
+                    <div class="faq-item" data-value="Qual a idade mínima?"><div class="box"></div><span>Qual a idade mínima?</span></div>
+                    <div class="faq-item" data-value="Com quanto tempo de antecedência preciso agendar?"><div class="box"></div><span>Com quanto tempo de antecedência preciso agendar?</span></div>
+                    <div class="faq-item" data-value="Vocês atendem em qual bairro / cidade?"><div class="box"></div><span>Vocês atendem em qual bairro / cidade?</span></div>
+                </div>
+                <div class="field-block" style="margin-top:20px;">
+                    <label class="field-label">Alguma outra pergunta que você sempre responde? (opcional)</label>
+                    <textarea id="f_faqExtra" placeholder="Escreva a pergunta e, se quiser, já deixe a resposta"></textarea>
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 14 — PROVA SOCIAL -->
+        <section class="step" data-step="14">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>PROVA SOCIAL</div>
+                <h1 class="headline">Tem depoimentos ou fotos de clientes satisfeitos pra usar no site?</h1>
+                <div class="card-grid" id="grid_provaSocial">
+                    <div class="opt-card" data-value="tenho">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Sim, tenho e posso enviar</b><span>Prints de conversa, avaliações, fotos de "fechado".</span></div>
+                    </div>
+                    <div class="opt-card" data-value="desorganizado">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Tenho, mas não está formatado</b><span>Envio depois, com calma.</span></div>
+                    </div>
+                    <div class="opt-card" data-value="naotenho">
+                        <div class="dot"></div>
+                        <div class="opt-text"><b>Ainda não tenho</b><span>Mas quero essa seção já pronta no site pra usar quando surgir.</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 15 — IDEIAS LIVRES -->
+        <section class="step" data-step="15">
+            <div class="step-inner">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>CRIATIVIDADE LIVRE</div>
+                <h1 class="headline">Sobrou alguma ideia solta? Fala tudo aqui.</h1>
+                <p class="subline">Pode ser uma referência, uma vontade, algo que você viu em outro site e achou incrível — não existe ideia demais.</p>
+                <textarea class="big" id="f_ideiasLivres" placeholder="Solta a criatividade..."></textarea>
+            </div>
+        </section>
+
+        <!-- STEP 16 — CONTATO FINAL -->
+        <section class="step" data-step="16">
+            <div class="step-inner narrow">
+                <div class="step-ornament-line" aria-hidden="true"></div>
+                <div class="eyebrow"><span class="dash"></span>ÚLTIMO PASSO</div>
+                <h1 class="headline">Pra fecharmos, como te chamamos e como a gente te contata?</h1>
+                <div class="field-block">
+                    <label class="field-label">Nome completo</label>
+                    <input type="text" id="f_nomeCompleto" placeholder="Seu nome">
+                </div>
+                <div class="field-block">
+                    <label class="field-label">WhatsApp</label>
+                    <input type="tel" id="f_whatsappFinal" placeholder="(71) 9 9999-9999">
+                </div>
+                <div class="field-block">
+                    <label class="field-label">Melhor horário pra te chamar (opcional)</label>
+                    <input type="text" id="f_melhorHorario" placeholder="Ex: à tarde, depois das 18h...">
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 17 — ENVIO -->
+        <section class="step" data-step="17">
+            <div class="step-inner narrow">
+                <div class="thanks-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                        <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="eyebrow"><span class="dash"></span>TUDO PRONTO</div>
+                <h1 class="headline">Seu briefing está completo.</h1>
+                <p class="subline">Isso é tudo que a gente precisa pra começar a desenhar o seu site. Escolha como quer nos enviar — as respostas já saem organizadas.</p>
+
+                <div class="review-actions">
+                    <a href="#" class="review-btn review-btn--primary" id="btnSendWhats" target="_blank" rel="noopener">
+                        <div class="ic">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.6 14.3c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.6-.6-2.8-1.2-4.7-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.2.1.4 0 .6-.1.2-.2.3-.4.5-.2.2-.4.4-.5.6-.2.2-.4.4-.2.7.2.3.9 1.5 2 2.4 1.3 1.2 2.5 1.6 2.8 1.7.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.1.5.2.6.3.1.2.1.9-.1 1.6z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <b>Enviar pelo WhatsApp</b>
+                            <span>Abre a conversa já com o resumo formatado</span>
+                        </div>
+                        <svg class="arrow-ic" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="review-footer-note">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    Suas respostas não são armazenadas em nenhum servidor. Elas só saem quando você escolher enviar.
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- NAV BAR — Voltar esquerda, Avançar direita -->
+    <div class="nav-bar" id="navBar">
+        <button class="btn-back" id="btnBack">← Voltar</button>
+        <div class="enter-hint">Pressione <kbd>Enter</kbd> ↵</div>
+        <button class="btn-next" id="btnNext">Avançar
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+    </div>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
